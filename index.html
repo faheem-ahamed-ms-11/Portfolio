@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faheem Ahamed M S | Personal Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand"></i> Portfolio</a>
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch between light and dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container" id="top">
+
+    <!-- ===== ABOUT ME ===== -->
+    <section class="card" id="about">
+      <h2 class="card-title"><i class="fa-solid fa-user"></i> About Me</h2>
+
+      <div class="about-content">
+        <div class="about-top">
+          <div class="photo">
+            <img src="images/photo.jpeg" alt="Photo of Faheem Ahamed M S">
+          </div>
+          <div class="intro-head">
+            <h1>Hello! I'm <span class="highlight">Faheem Ahamed</span></h1>
+            <p class="role">Computer Science Undergraduate</p>
+          </div>
+        </div>
+
+        <div class="intro">
+          <p class="bio">
+            Enthusiastic Computer Science undergraduate with basic Python knowledge
+            and an interest in software development. A quick learner with good
+            problem-solving and teamwork skills, eager to explore new technologies
+            and gain practical experience.
+          </p>
+          <a href="PDFs/Faheem.pdf" class="btn" download>
+            <i class="fa-solid fa-arrow-down-to-line"></i> Download Resume
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="card" id="skills">
+      <h2 class="card-title"><i class="fa-solid fa-gear"></i> Skills</h2>
+
+      <h3 class="sub-title sub-small">Technical</h3>
+      <div class="skills-grid skills-tech">
+        <div class="skill">
+          <i class="fa-brands fa-python" style="color:#3776ab"></i>
+          <span>Python</span>
+        </div>
+        <div class="skill">
+          <i class="fa-solid fa-code" style="color:#00599c"></i>
+          <span>C++</span>
+        </div>
+        <div class="skill">
+          <i class="fa-brands fa-js" style="color:#f0b800"></i>
+          <span>JavaScript</span>
+        </div>
+      </div>
+
+      <h3 class="sub-title sub-small">Professional</h3>
+      <div class="skills-grid">
+        <div class="skill">
+          <i class="fa-solid fa-puzzle-piece" style="color:#0071e3"></i>
+          <span>Problem Solving</span>
+        </div>
+        <div class="skill">
+          <i class="fa-solid fa-comments" style="color:#34c759"></i>
+          <span>Communication</span>
+        </div>
+        <div class="skill">
+          <i class="fa-solid fa-users" style="color:#ff9500"></i>
+          <span>Teamwork</span>
+        </div>
+        <div class="skill">
+          <i class="fa-solid fa-clock" style="color:#af52de"></i>
+          <span>Time Management</span>
+        </div>
+        <div class="skill">
+          <i class="fa-solid fa-arrows-rotate" style="color:#32d4f5"></i>
+          <span>Adaptability</span>
+        </div>
+        <div class="skill">
+          <i class="fa-solid fa-lightbulb" style="color:#ffcc00"></i>
+          <span>Critical Thinking</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION & PROJECTS ===== -->
+    <section class="card wide" id="education">
+      <h2 class="card-title"><i class="fa-solid fa-graduation-cap"></i> Education &amp; Projects</h2>
+
+      <h3 class="sub-title"><i class="fa-solid fa-book-open"></i> Education</h3>
+      <div class="edu-grid">
+        <div class="edu-item">
+          <span class="date">2025 – Present</span>
+          <h4>B.Tech Computer Science</h4>
+          <p>Muthoot College</p>
+        </div>
+        <div class="edu-item">
+          <span class="date">2023 – 2025</span>
+          <h4>Higher Secondary</h4>
+          <p>Airport School</p>
+        </div>
+        <div class="edu-item">
+          <span class="date">2021 – 2023</span>
+          <h4>Secondary Education</h4>
+          <p>Horizon School</p>
+        </div>
+      </div>
+
+      <h3 class="sub-title sub-spaced"><i class="fa-solid fa-laptop-code"></i> Projects &amp; Learning</h3>
+      <div class="proj-grid">
+        <article class="proj-card">
+          <div class="proj-icon thumb-api"><i class="fa-brands fa-python"></i></div>
+          <h4>Python Programming</h4>
+          <p>Learning Python basics, coding and logical problem-solving.</p>
+          <span class="status">Beginner Level · 2016</span>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-icon thumb-event"><i class="fa-solid fa-user-graduate"></i></div>
+          <h4>Personal Development</h4>
+          <p>Exploring software development and learning new technologies.</p>
+          <span class="status">Self Learning · Present</span>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-icon thumb-future"><i class="fa-solid fa-rocket"></i></div>
+          <h4>Future Project Development</h4>
+          <p>Building applications and exploring web development.</p>
+          <span class="status">In Progress</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ME ===== -->
+    <section class="card wide" id="contact">
+      <h2 class="card-title"><i class="fa-solid fa-envelope"></i> Contact Me</h2>
+
+      <div class="two-col">
+        <!-- Contact info -->
+        <div class="col contact-info">
+          <div class="contact-item">
+            <span class="icon-circle"><i class="fa-solid fa-envelope"></i></span>
+            <div>
+              <h4>Email</h4>
+              <p>faheemms.mits@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="icon-circle"><i class="fa-solid fa-phone"></i></span>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 790 789 6882</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="icon-circle"><i class="fa-solid fa-location-dot"></i></span>
+            <div>
+              <h4>Address</h4>
+              <p>409, Ramanujan Block, MITS</p>
+            </div>
+          </div>
+
+          <div class="socials">
+            <!-- Replace each href with your own profile link -->
+            <a href="https://github.com/faheem-ahamed-ms-11" target="_blank" rel="noopener" class="s-github">
+              <i class="fa-brands fa-github"></i><span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BM2zdsC4hScy1dTp0rlAT4w%3D%3D" target="_blank" rel="noopener" class="s-linkedin">
+              <i class="fa-brands fa-linkedin-in"></i><span>LinkedIn</span>
+            </a>
+            <a href="https://www.youtube.com/@FaheemMITS" target="_blank" rel="noopener" class="s-youtube">
+              <i class="fa-brands fa-youtube"></i><span>YouTube</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <form class="col contact-form" id="contactForm">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-full">Send Message</button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Copyright &copy; 2026 Faheem Ahamed M S. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Dark mode toggle
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById("themeToggle");
+      var icon = btn.querySelector("i");
+      var media = window.matchMedia("(prefers-color-scheme: dark)");
+
+      function currentTheme() {
+        var set = root.getAttribute("data-theme");
+        if (set) return set;
+        return media.matches ? "dark" : "light";
+      }
+
+      function showIcon() {
+        icon.className = currentTheme() === "dark" ? "fa-solid fa-sun" : "fa-solid fa-moon";
+      }
+
+      btn.addEventListener("click", function () {
+        var next = currentTheme() === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        try { localStorage.setItem("theme", next); } catch (e) {}
+        showIcon();
+      });
+
+      showIcon();
+    })();
+
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("formNote").textContent = "Thanks! Your message has been sent.";
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
